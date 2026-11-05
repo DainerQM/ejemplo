@@ -1,40 +1,40 @@
-# Hello, World! en Python
+# Hello, World! in Python
 
-Este proyecto es una primera introducción a Python. Enseña cómo mostrar un
-mensaje en la consola con la función integrada `print()`.
+This project is a first introduction to Python. It teaches how to display a
+message in the console using the built-in `print()` function.
 
-## El código
+## The code
 
-El ejemplo está en [`main.py`](main.py):
+The example is in [`main.py`](main.py):
 
 ```python
 print("Hello, world!")
 ```
 
-## ¿Qué significa cada parte?
+## What does each part mean?
 
-1. `print` es una función integrada de Python que muestra información en la
-   consola.
-2. Los paréntesis `()` indican que estamos llamando a la función.
-3. `"Hello, world!"` es el texto que le pasamos a `print()`. Las comillas
-   indican que es una cadena de texto.
-4. Al ejecutar la línea, Python muestra el texto y termina esa línea de salida.
+1. `print` is a built-in Python function that displays information in the
+   console.
+2. The parentheses `()` mean that we are calling the function.
+3. `"Hello, world!"` is the text passed to `print()`. The quotation marks show
+   that it is a string.
+4. When this line runs, Python displays the text and ends the output line.
 
-## Cómo ejecutarlo
+## How to run it
 
-Abre una terminal en la carpeta del proyecto y ejecuta:
+Open a terminal in the project folder and run:
 
 ```bash
 python main.py
 ```
 
-En algunos sistemas, el comando puede ser `python3 main.py`.
+On some systems, the command may be `python3 main.py`.
 
-## Resultado esperado
+## Expected output
 
 ```text
 Hello, world!
 ```
 
-Puedes cambiar el texto entre comillas y volver a ejecutar el programa para
-probar otros mensajes.
+Change the text inside the quotation marks and run the program again to try
+different messages.

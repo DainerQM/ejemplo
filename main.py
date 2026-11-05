@@ -1,3 +1,3 @@
-"""Muestra un saludo en la consola usando la función print()."""
+"""Display a greeting in the console using the print() function."""
 
 print("Hello, world!")
